@@ -4,6 +4,7 @@
 " Last Change:  2026 Feb 20
 " Origin:       https://github.com/joukevandermaas/vim-ember-hbs
 " Credits:      Jouke van der Maas
+" License:      Same as Vim
 
 " Vim detects GJS/GTS files as {java,type}script.glimmer
 " Vim will read the javascript/typescript syntax files first and set
